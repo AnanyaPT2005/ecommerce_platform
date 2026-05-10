@@ -1,0 +1,20 @@
+# Compiled Java classes
+*.class
+bin/
+
+# IDE files
+.vscode/
+
+# Tomcat generated files
+work/
+temp/
+
+# Build output
+web/WEB-INF/classes/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
